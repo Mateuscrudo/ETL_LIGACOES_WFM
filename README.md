@@ -1,4 +1,10 @@
-# ETL de Obras
+# ETL de Obras / WFM
+
+[Série de Engenharia de Dados](https://mateuscrudo.github.io/#serie) · 01 e 02 · [Arquitetura e exemplos](https://mateuscrudo.github.io/cases/obras.html)
+
+**Como localizar uma matrícula quando os controles divergem?** O Python consolida as abas de campo e de controle, registra a origem e procura evidências para recuperar matrículas. Casos ambíguos ficam para conferência. O Excel permite revisar os dados gravados em SQLite.
+
+**Resultado documentado com dados fictícios** — 126 testes aprovados. A amostra gerou 3 registros com matrícula, hidrômetro e data de execução. [Relatório da execução local](VALIDACAO.md). A [publicação sobre o problema](https://lnkd.in/p/d-g9KxBN) descreve a rotina original. A amostra não mede o tempo economizado pela equipe.
 
 Projeto de portfólio em Python que consolida planilhas de campo e de controle em uma base que pode ser consultada por matrícula. As saídas são um arquivo Excel para conferência e um banco SQLite para consultas.
 
